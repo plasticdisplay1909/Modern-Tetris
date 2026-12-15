@@ -42,7 +42,7 @@ namespace tetris {
             // Occupied cells of tetris block
             [[nodiscard]] CellArray cells() const noexcept;
 
-            // Return translated postion (x+dx,y+dx)
+            // Return translated postion (x+dx,y+dy)
             // No collision check here
             [[nodiscard]] Piece moved(int dx,int dy) const noexcept;
 

@@ -134,6 +134,8 @@ namespace tetris {
             c.x+=position_.x;
             c.y+=position_.y;
         }
+
+        return out;
     }
 
     // Returns a new piece translated by the given offset.
